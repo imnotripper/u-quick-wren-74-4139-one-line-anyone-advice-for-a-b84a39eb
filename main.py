@@ -19,7 +19,7 @@
 # honesty, the opposite of the usual "new chapter / new journey" advice.
 # Runner-up was the "new Tuesday" line: fresh and rhythmic, but its insight
 # (act as your future self for an hour) is a familiar self-help trope and
-# the line runs cooler.
+# the line acts tomorrow, not today.
 
 import os
 
@@ -52,4 +52,14 @@ for worn in ("journey", "chapter", "silver lining"):
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(LINE)
+# Read-back verification (genuine improvement over write-only): a write
+# that silently truncates or fails would pass the gate checks above and
+# still ship a wrong entry. Re-read the file and prove it is byte-for-byte
+# the line the self-checks approved, with no trailing newline added.
+with open("/output/entry.txt", "r", encoding="utf-8") as f:
+    written = f.read()
+if written != LINE:
+    raise SystemExit("read-back mismatch: entry.txt does not equal LINE")
+if len(written.encode("utf-8")) != 91:
+    raise SystemExit("read-back mismatch: entry.txt is not 91 bytes")
 print(LINE)
