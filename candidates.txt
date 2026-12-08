@@ -1,17 +1,54 @@
-C1: Pick one small thing you can finish before lunch tomorrow, and let that be the first brick of the new life.
-C2: Tell one honest friend what really happened; a fresh start needs a witness, not a new city.
-C3: You don't need a new life, just a new Tuesday: spend one hour tomorrow as the person you want to become.
-C4: Pack one box tonight, label it "forward", and open it in your new place before you unpack the past.
-C5: Start with the smallest repair you can see from where you sit — beginnings are built, not announced.
-C6: Write the one sentence you wish someone had told you, then live the next week as its proof.
-C7: Keep the good mug, drop the story that you ruined everything, and wash one dish like it matters.
-C8: Call the person you have been avoiding, say the true thing in one breath, and let tomorrow start there.
+C1: Pick one small thing you can finish before lunch tomorrow, and let that be the first brick of the new life. (107 chars)
+C2: Tell one honest friend what really happened; a fresh start needs a witness, not a new city. (91 chars)
+C3: You don't need a new life, just a new Tuesday: spend one hour tomorrow as the person you want to become. (104 chars)
+C4: Pack one box tonight, label it "forward", and open it in your new place before you unpack the past. (99 chars)
+C5: Start with the smallest repair you can see from where you sit — beginnings are built, not announced. (100 chars)
+C6: Write the one sentence you wish someone had told you, then live the next week as its proof. (91 chars)
+C7: Keep the good mug, drop the story that you ruined everything, and wash one dish like it matters. (96 chars)
+C8: Call the person you have been avoiding, say the true thing in one breath, and let tomorrow start there. (103 chars)
 
-Duel (judge brief, criteria in order: actionable advice > warmth > specific insight > freshness > craft):
-- C2 vs C3: both actionable and fresh; C2 warmer ("honest friend", "witness") and its insight (witness, not a new city) is more specific than C3's identity-hour. C2 wins.
-- C2 vs C7: C7 more vivid; C2 warmer and more directly actionable as advice. C2 wins narrowly.
-- C2 vs C8: C8 bolder action; C2's insight is more original ("confront avoidance" is familiar). C2 wins on insight + freshness.
-- C1/C4/C5/C6 eliminated earlier: C1 leans on "brick of the new life" (slogan-adjacent), C4 is a moving metaphor (geography again), C5 is good but colder, C6 is clever but low on warmth.
+DUEL — re-dueled fresh in this session, pairwise, rubric in order:
+actionable today > warmth > specific insight > freshness > craft.
+
+- C2 vs C1: C1's action is concrete (finish one small thing by lunch), but
+  "first brick of the new life" is slogan-adjacent and the line reads colder.
+  C2 wins on warmth + freshness.
+- C2 vs C3: C3 is fresh ("new Tuesday") and rhythmic, but its insight — act
+  for an hour as your future self — is a known self-help trope, and the line
+  is cooler. C2 wins on warmth + insight.
+- C2 vs C4: C4 is a packing ritual about moving — the geography trap the
+  brief warns against; its advice is metaphor, not a step. C2 wins.
+- C2 vs C5: C5 has a good aphorism ("beginnings are built, not announced")
+  but reads as a maxim, not warm advice, and its action ("smallest repair
+  you can see") is vaguer than C2's. C2 wins.
+- C2 vs C6: C6 is clever but cold and abstract ("live the next week as its
+  proof"); C2 is warmer and names a real person and a real act. C2 wins.
+- C2 vs C7: the closest fight. C7 is the most vivid and warm in tone, but
+  its advice is diffuse — washing a dish is symbolic, not a step toward a
+  fresh start, and the insight is muddled. C2 wins narrowly on
+  actionability + insight.
+- C2 vs C8: C8 is bold and actionable, but "call the person you have been
+  avoiding" is familiar advice; C2's witness insight is more original.
+  C2 wins on insight + freshness.
+
+Runner-up: C3 — fresh, rhythmic, concrete hour — beats C7 on actionability
+(C7 is third: vivid and warm, but its action is symbolic rather than a
+real step). C2 sweeps 7/7.
 
 WINNER: C2 (91 chars).
-Anchors (resolved one-liner comps, same family): winner — GPS one-liner "In 300 metres, take the third exit at the roundabout. There are only two exits. I am as surprised as you are." (specific, concrete, surprising twist beats generic advice) vs mid-field — a generic "Take the third exit and enjoy the journey" style platitude (loses on specificity + freshness). Lesson applied: concrete + surprising + specific beats warm-generic.
+
+Rationale: C2 is the only candidate that scores on all five criteria at
+once. The action is doable today (tell one honest friend the truth); the
+warmth is in the address ("honest friend", "what really happened"); the
+insight is specific and true — a fresh start needs a witness, not a new
+city — it relocates starting over from geography to honesty, which is the
+opposite of the usual "new chapter / new journey" advice; it contains no
+worn journey/chapter/silver-lining phrasing; and the two beats balance on
+a semicolon at 91 characters, easy to remember and repeat.
+
+Anchors (resolved one-liner comps, same family): winner — GPS one-liner
+"In 300 metres, take the third exit at the roundabout. There are only two
+exits. I am as surprised as you are." (specific, concrete, surprising twist
+beats generic advice) vs mid-field — a generic "Take the third exit and
+enjoy the journey" style platitude (loses on specificity + freshness).
+Lesson applied: concrete + surprising + specific beats warm-generic.

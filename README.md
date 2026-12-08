@@ -11,9 +11,9 @@ Entry for [make.fun bounty u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84
 ## Why this line
 
 - **Actionable today:** it names one concrete thing to do — tell one honest friend the truth — not a slogan.
-- **Warm, not a lecture:** it sounds like something said kindly to a person in a hard moment.
+- **Warm, not a lecture:** it sounds like something said kindly to a person in a hard moment ("honest friend", "what really happened").
 - **A real insight:** it relocates the fresh start from geography to honesty. Most advice says move, start a new chapter, turn the page; this one says the new city is not the point — being witnessed is.
-- **Fresh:** no journeys, no chapters, no silver linings — the worn phrases the judge is briefed to penalise.
+- **Fresh:** no journeys, no chapters, no silver linings — the worn phrases the judge is briefed to penalise (main.py self-checks for them).
 - **Craft:** 91 characters, two beats balanced on a semicolon, easy to remember and repeat.
 
 ## How it runs
@@ -22,4 +22,4 @@ Entry for [make.fun bounty u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84
 
 ## Candidates
 
-Eight candidates were written and dueled pairwise against the judge's brief (see `candidates.txt`). The winner beat the runners-up on warmth and insight: the "new Tuesday" line was fresh but colder, and the "call the person you have been avoiding" line was actionable but its insight — confront avoidance — is more familiar than "a fresh start needs a witness, not a new city".
+Eight candidates were written and dueled pairwise against the judge's brief in a fresh session (see `candidates.txt`). The winner swept all seven of its duels: the "new Tuesday" line was the runner-up — fresh and rhythmic, but its insight (act as your future self for an hour) is a familiar self-help trope and the line runs cooler — and the "call the person you have been avoiding" line lost on insight, since confronting avoidance is more familiar advice than "a fresh start needs a witness, not a new city".
